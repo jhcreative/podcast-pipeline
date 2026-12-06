@@ -1,0 +1,95 @@
+{
+  "_fixture_note": "SYNTHETIC — fixtures_gen/blog02.py (SHARE-05): invented guest, invented words, no real person.",
+  "quotes": [
+    {
+      "id": "q01",
+      "speaker": "Dr. Ravenna Fairhallowen",
+      "text": "People think sleep is about how long you lie down. I think it is about when. Your clock decides the hour, your temperature follows it, and in midlife both of them start drifting.",
+      "heading": "Melatonin, Body Heat & the Perimenopause Night",
+      "transcript_start_ms": 0,
+      "transcript_end_ms": 0,
+      "seo_keywords": [
+        "melatonin, body heat & the perimenopause night",
+        "perimenopause",
+        "synthetic fixture"
+      ],
+      "seo_rationale": "Synthetic fixture: invented rationale, kept for the field's shape.",
+      "reel_hook": "People think sleep is about how long you lie down.",
+      "reel_candidate": true,
+      "lisa_approved": true,
+      "lisa_note": "Synthetic fixture: invented quote from an invented guest. Ships as-is."
+    },
+    {
+      "id": "q02",
+      "speaker": "Dr. Ravenna Fairhallowen",
+      "text": "My patients describe the same evening: tired at nine, wide awake at eleven. That gap is melatonin turning up late. It still turns up. It just keeps a different timetable now.",
+      "heading": "The Night Hormone That Keeps Slipping",
+      "transcript_start_ms": 0,
+      "transcript_end_ms": 0,
+      "seo_keywords": [
+        "the night hormone that keeps slipping",
+        "perimenopause",
+        "synthetic fixture"
+      ],
+      "seo_rationale": "Synthetic fixture: invented rationale, kept for the field's shape.",
+      "reel_hook": "My patients describe the same evening: tired at nine, wide awake at eleven.",
+      "reel_candidate": true,
+      "lisa_approved": true,
+      "lisa_note": "Synthetic fixture: invented quote from an invented guest. Ships as-is."
+    },
+    {
+      "id": "q03",
+      "speaker": "Dr. Ravenna Fairhallowen",
+      "text": "Before deep sleep, your core cools by about a degree. A hot flash reverses that in a minute, and the brain reads the heat as morning.",
+      "heading": "The Thermostat Drops First",
+      "transcript_start_ms": 0,
+      "transcript_end_ms": 0,
+      "seo_keywords": [
+        "the thermostat drops first",
+        "perimenopause",
+        "synthetic fixture"
+      ],
+      "seo_rationale": "Synthetic fixture: invented rationale, kept for the field's shape.",
+      "reel_hook": "Before deep sleep, your core cools by about a degree.",
+      "reel_candidate": true,
+      "lisa_approved": true,
+      "lisa_note": "Synthetic fixture: invented quote from an invented guest. Ships as-is."
+    },
+    {
+      "id": "q04",
+      "speaker": "Dr. Ravenna Fairhallowen",
+      "text": "Choose one wake time and defend it. Seven days a week. The evening sorts itself out once the morning is fixed.",
+      "heading": "The Simplest Sleep Reset You Can Start Tonight",
+      "transcript_start_ms": 0,
+      "transcript_end_ms": 0,
+      "seo_keywords": [
+        "the simplest sleep reset you can start tonight",
+        "perimenopause",
+        "synthetic fixture"
+      ],
+      "seo_rationale": "Synthetic fixture: invented rationale, kept for the field's shape.",
+      "reel_hook": "Choose one wake time and defend it.",
+      "reel_candidate": true,
+      "lisa_approved": true,
+      "lisa_note": "Synthetic fixture: invented quote from an invented guest. Ships as-is."
+    },
+    {
+      "id": "q05",
+      "speaker": "Dr. Ravenna Fairhallowen",
+      "text": "I keep a notebook by the bed and write one line each morning. After a month you can see your own pattern, and it is usually kinder than the one you feared.",
+      "heading": "Sleep as a Craft",
+      "transcript_start_ms": 0,
+      "transcript_end_ms": 0,
+      "seo_keywords": [
+        "sleep as a craft",
+        "perimenopause",
+        "synthetic fixture"
+      ],
+      "seo_rationale": "Synthetic fixture: invented rationale, kept for the field's shape.",
+      "reel_hook": "I keep a notebook by the bed and write one line each morning.",
+      "reel_candidate": true,
+      "lisa_approved": true,
+      "lisa_note": "Synthetic fixture: invented quote from an invented guest. Ships as-is."
+    }
+  ]
+}

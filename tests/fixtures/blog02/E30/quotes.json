@@ -1,0 +1,95 @@
+{
+  "_fixture_note": "SYNTHETIC — fixtures_gen/blog02.py (SHARE-05): invented guest, invented words, no real person.",
+  "quotes": [
+    {
+      "id": "q01",
+      "speaker": "Dr. Oriel Velloquin",
+      "text": "Your muscles are where most of your lunch goes. Use them after a meal, even a ten-minute walk, and your blood sugar notices.",
+      "heading": "Muscle, Blood Sugar, and the Sitting Decade",
+      "transcript_start_ms": 0,
+      "transcript_end_ms": 0,
+      "seo_keywords": [
+        "muscle, blood sugar, and the sitting decade",
+        "perimenopause",
+        "synthetic fixture"
+      ],
+      "seo_rationale": "Synthetic fixture: invented rationale, kept for the field's shape.",
+      "reel_hook": "Your muscles are where most of your lunch goes.",
+      "reel_candidate": true,
+      "lisa_approved": true,
+      "lisa_note": "Synthetic fixture: invented quote from an invented guest. Ships as-is."
+    },
+    {
+      "id": "q02",
+      "speaker": "Dr. Oriel Velloquin",
+      "text": "The rest day is part of the training plan. Muscle gets stronger while you recover, so I put the day off in my calendar in ink.",
+      "heading": "The Fifth Habit: Rest Days and Recovery",
+      "transcript_start_ms": 0,
+      "transcript_end_ms": 0,
+      "seo_keywords": [
+        "the fifth habit: rest days and recovery",
+        "perimenopause",
+        "synthetic fixture"
+      ],
+      "seo_rationale": "Synthetic fixture: invented rationale, kept for the field's shape.",
+      "reel_hook": "The rest day is part of the training plan.",
+      "reel_candidate": true,
+      "lisa_approved": true,
+      "lisa_note": "Synthetic fixture: invented quote from an invented guest. Ships as-is."
+    },
+    {
+      "id": "q03",
+      "speaker": "Dr. Oriel Velloquin",
+      "text": "Bone grows where it is asked to work. After menopause it needs a firmer request, and a few small hops on the kitchen floor make one.",
+      "heading": "Bone, Impact, and the Hormone Shift",
+      "transcript_start_ms": 0,
+      "transcript_end_ms": 0,
+      "seo_keywords": [
+        "bone, impact, and the hormone shift",
+        "perimenopause",
+        "synthetic fixture"
+      ],
+      "seo_rationale": "Synthetic fixture: invented rationale, kept for the field's shape.",
+      "reel_hook": "Bone grows where it is asked to work.",
+      "reel_candidate": true,
+      "lisa_approved": true,
+      "lisa_note": "Synthetic fixture: invented quote from an invented guest. Ships as-is."
+    },
+    {
+      "id": "q04",
+      "speaker": "Heather Reilly-Hemstra",
+      "text": "My kitchen chair is now my gym. Twice a day, up and down, while the kettle boils.",
+      "heading": "Sit-to-Stands, Stairs, and the Limits of Walking",
+      "transcript_start_ms": 0,
+      "transcript_end_ms": 0,
+      "seo_keywords": [
+        "sit-to-stands, stairs, and the limits of walking",
+        "perimenopause",
+        "synthetic fixture"
+      ],
+      "seo_rationale": "Synthetic fixture: invented rationale, kept for the field's shape.",
+      "reel_hook": "My kitchen chair is now my gym.",
+      "reel_candidate": true,
+      "lisa_approved": true,
+      "lisa_note": "Synthetic fixture: invented quote from an invented guest. Ships as-is."
+    },
+    {
+      "id": "q05",
+      "speaker": "Dr. Oriel Velloquin",
+      "text": "Grip is easy to measure and easy to train. Carry the shopping in two hands, hang from a bar for a few seconds, and check again in a month.",
+      "heading": "The Grip Strength Study",
+      "transcript_start_ms": 0,
+      "transcript_end_ms": 0,
+      "seo_keywords": [
+        "the grip strength study",
+        "perimenopause",
+        "synthetic fixture"
+      ],
+      "seo_rationale": "Synthetic fixture: invented rationale, kept for the field's shape.",
+      "reel_hook": "Grip is easy to measure and easy to train.",
+      "reel_candidate": true,
+      "lisa_approved": true,
+      "lisa_note": "Synthetic fixture: invented quote from an invented guest. Ships as-is."
+    }
+  ]
+}

@@ -1,0 +1,614 @@
+{
+  "_fixture_note": "SYNTHETIC — the shape of GET /api/pages/blog/<slug> on Tailor, built by fixtures_gen/blog02.py from this folder's inputs with the golden test's ACCEPTED_DELTAS applied in reverse; invented ids, invented guest.",
+  "id": "00000000-0000-4000-8000-000000000e31",
+  "slug": "rest-is-the-rhythm-melatonin-body-heat-perimenopause-night",
+  "title": "Rest Is the Rhythm | Melatonin, Body Heat & Perimenopause Night Connection | GenX Hits Menopause E31",
+  "parent_slug": "blog",
+  "sort_order": 0,
+  "is_home": false,
+  "page_mode": "navigation",
+  "module_key": null,
+  "status": "published",
+  "nav_area": "header",
+  "thumbnail_media_id": null,
+  "thumbnail_focal_x": null,
+  "thumbnail_focal_y": null,
+  "meta_description": "Sleep physiologist Dr. Ravenna Fairhallowen (a synthetic guest) joins Heather to talk about the body clock, body heat & the perimenopause night.",
+  "card_media_id": "00000000-0000-4000-8000-0000000c0031",
+  "card_focal_x": null,
+  "card_focal_y": null,
+  "created_at": "2026-09-14T13:48:51.210139Z",
+  "updated_at": "2026-09-21T23:18:25.143388Z",
+  "html": "",
+  "js": "",
+  "scss": "",
+  "author_display_name": {
+    "first_name": "Heather",
+    "last_name": "Reilly Hiemstra"
+  },
+  "last_edited_by_display_name": {
+    "first_name": "Heather",
+    "last_name": "Reilly Hiemstra"
+  },
+  "published_at": "2026-07-23T16:48:00Z",
+  "tags": [
+    {
+      "slug": "podcast",
+      "name": "Podcast",
+      "color": null
+    }
+  ],
+  "feeds": [],
+  "galleries": [],
+  "content_mode": "blocks",
+  "blocks": [
+    {
+      "type": "section",
+      "headline": {
+        "inlines": [],
+        "type": "h2"
+      },
+      "content": [
+        {
+          "type": "p",
+          "inlines": [
+            {
+              "type": "text",
+              "text": "In ",
+              "marks": [],
+              "href": null
+            },
+            {
+              "type": "text",
+              "text": "“Rest Is the Rhythm | Melatonin, Body Heat & Perimenopause Night Connection”",
+              "marks": [
+                "strong"
+              ],
+              "href": null
+            },
+            {
+              "type": "text",
+              "text": ", host ",
+              "marks": [],
+              "href": null
+            },
+            {
+              "type": "text",
+              "text": "Heather Reilly Hiemstra",
+              "marks": [],
+              "href": "/about"
+            },
+            {
+              "type": "text",
+              "text": " sits down with ",
+              "marks": [],
+              "href": null
+            },
+            {
+              "type": "text",
+              "text": "Dr. Ravenna Fairhallowen",
+              "marks": [
+                "strong"
+              ],
+              "href": null
+            },
+            {
+              "type": "text",
+              "text": " — sleep physiologist and synthetic test guest — for a conversation about the body clock and what perimenopause nights are telling you.",
+              "marks": [],
+              "href": null
+            }
+          ]
+        },
+        {
+          "type": "cta",
+          "label": "Listen on Spotify",
+          "href": "https://open.spotify.com/episode/0SynthEp31AbCdEfGhJkLm"
+        },
+        {
+          "type": "cta",
+          "label": "Listen on Apple",
+          "href": "https://podcasts.apple.com/us/podcast/rest-is-the-rhythm-melatonin-body-heat/id1785708777?i=1000000000031"
+        },
+        {
+          "type": "cta",
+          "label": "Listen on Audible",
+          "href": "https://www.amazon.com/GenX-Hits-Menopause/dp/B0DQ8YXF3D"
+        }
+      ],
+      "image": null,
+      "keep_narrow": false
+    },
+    {
+      "type": "toc",
+      "title": "On this page"
+    },
+    {
+      "type": "section",
+      "headline": {
+        "inlines": [],
+        "type": "h2"
+      },
+      "content": [
+        {
+          "type": "p",
+          "inlines": [
+            {
+              "type": "text",
+              "text": "Heather talks shop with Dr. Ravenna Fairhallowen - sleep physiologist, former night-shift baker turned lab scientist, and keeper of a twenty-year sleep diary - about the clock that runs every night whether or not anyone is watching it.",
+              "marks": [],
+              "href": null
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "inlines": [
+            {
+              "type": "text",
+              "text": "Every evening the body clock dims the lights, lowers the thermostat and sends most of the house to bed; in perimenopause the same clock starts taking instructions from hormones that no longer keep regular hours.",
+              "marks": [],
+              "href": null
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "inlines": [
+            {
+              "type": "text",
+              "text": "Waking at four, kicking off the covers, yawning through the afternoon: this episode explains the pattern and ends with one change to try tonight.",
+              "marks": [],
+              "href": null
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "inlines": [
+            {
+              "type": "text",
+              "text": "Conversations include:",
+              "marks": [],
+              "href": null
+            }
+          ]
+        },
+        {
+          "type": "ul",
+          "items": [
+            {
+              "type": "li",
+              "inlines": [
+                {
+                  "type": "text",
+                  "text": "The Night Hormone That Keeps Slipping",
+                  "marks": [
+                    "strong"
+                  ],
+                  "href": null
+                },
+                {
+                  "type": "text",
+                  "text": " Melatonin - named for the ",
+                  "marks": [],
+                  "href": null
+                },
+                {
+                  "type": "text",
+                  "text": "darkening",
+                  "marks": [
+                    "em"
+                  ],
+                  "href": null
+                },
+                {
+                  "type": "text",
+                  "text": " of the skin cells where it was first found - rises as the light fades, and a later, flatter rise in midlife can show up as broken sleep. Dr. Ravenna draws the curve on a napkin.",
+                  "marks": [],
+                  "href": null
+                }
+              ]
+            },
+            {
+              "type": "li",
+              "inlines": [
+                {
+                  "type": "text",
+                  "text": "Why Your Clock Runs Early After Forty",
+                  "marks": [
+                    "strong"
+                  ],
+                  "href": null
+                },
+                {
+                  "type": "text",
+                  "text": " How the timing of the body clock shifts with age, and why an early bedtime can still end in a 4 a.m. wake-up.",
+                  "marks": [],
+                  "href": null
+                }
+              ]
+            },
+            {
+              "type": "li",
+              "inlines": [
+                {
+                  "type": "text",
+                  "text": "Hot Nights, Cold Feet, and the Thermostat ",
+                  "marks": [
+                    "strong"
+                  ],
+                  "href": null
+                },
+                {
+                  "type": "text",
+                  "text": " Core temperature has to drop for deep sleep to start, and what a hot flash does to that small, careful dip.",
+                  "marks": [],
+                  "href": null
+                }
+              ]
+            },
+            {
+              "type": "li",
+              "inlines": [
+                {
+                  "type": "text",
+                  "text": "Screens, Wine, and the Second Wind",
+                  "marks": [
+                    "strong"
+                  ],
+                  "href": null
+                },
+                {
+                  "type": "text",
+                  "text": " What evening light and a nightcap do to the first half of the night, and why the second half pays for it.",
+                  "marks": [],
+                  "href": null
+                }
+              ]
+            },
+            {
+              "type": "li",
+              "inlines": [
+                {
+                  "type": "text",
+                  "text": "The Simplest Sleep Reset You Can Start Tonight ",
+                  "marks": [
+                    "strong"
+                  ],
+                  "href": null
+                },
+                {
+                  "type": "text",
+                  "text": " A cool room, a fixed wake time and ten minutes of morning daylight, and the order to try them in.",
+                  "marks": [],
+                  "href": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "inlines": [
+            {
+              "type": "text",
+              "text": "Listen tonight, then keep the same wake time for two weeks and see what changes.",
+              "marks": [],
+              "href": null
+            }
+          ]
+        }
+      ],
+      "image": null,
+      "keep_narrow": false
+    },
+    {
+      "type": "section",
+      "headline": {
+        "inlines": [
+          {
+            "text": "About Dr. Ravenna Fairhallowen"
+          }
+        ],
+        "type": "h2"
+      },
+      "content": [
+        {
+          "type": "p",
+          "inlines": [
+            {
+              "type": "text",
+              "text": "Dr. Ravenna Fairhallowen is a sleep physiologist who studies circadian timing and body temperature in shift workers. She is a synthetic guest, invented for testing: no real person, practice or platform stands behind the name.",
+              "marks": [],
+              "href": null
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "inlines": [
+            {
+              "type": "text",
+              "text": "In this invented bio she keeps bees on the clinic roof, swims in the sea before breakfast, and writes a short weekly letter about sleep for anyone who asks for it.",
+              "marks": [],
+              "href": null
+            }
+          ]
+        }
+      ],
+      "image": null,
+      "keep_narrow": false
+    },
+    {
+      "type": "section",
+      "headline": {
+        "inlines": [
+          {
+            "text": "Episode Highlights"
+          }
+        ],
+        "type": "h2"
+      },
+      "content": [
+        {
+          "inlines": [
+            {
+              "text": "Melatonin, Body Heat & the Perimenopause Night"
+            }
+          ],
+          "type": "h3"
+        }
+      ],
+      "image": null,
+      "keep_narrow": false
+    },
+    {
+      "type": "blockquote",
+      "quote": "“People think sleep is about how long you lie down. I think it is about when. Your clock decides the hour, your temperature follows it, and in midlife both of them start drifting.”",
+      "attribution": "Dr. Ravenna",
+      "source": null,
+      "source_url": null,
+      "background": "plain",
+      "background_media_id": null
+    },
+    {
+      "type": "section",
+      "headline": {
+        "inlines": [],
+        "type": "h2"
+      },
+      "content": [
+        {
+          "inlines": [
+            {
+              "text": "The Night Hormone That Keeps Slipping"
+            }
+          ],
+          "type": "h3"
+        }
+      ],
+      "image": null,
+      "keep_narrow": false
+    },
+    {
+      "type": "blockquote",
+      "quote": "“My patients describe the same evening: tired at nine, wide awake at eleven. That gap is melatonin turning up late. It still turns up. It just keeps a different timetable now.”",
+      "attribution": "Dr. Ravenna",
+      "source": null,
+      "source_url": null,
+      "background": "plain",
+      "background_media_id": null
+    },
+    {
+      "type": "section",
+      "headline": {
+        "inlines": [],
+        "type": "h2"
+      },
+      "content": [
+        {
+          "inlines": [
+            {
+              "text": "The Thermostat Drops First"
+            }
+          ],
+          "type": "h3"
+        }
+      ],
+      "image": null,
+      "keep_narrow": false
+    },
+    {
+      "type": "blockquote",
+      "quote": "“Before deep sleep, your core cools by about a degree. A hot flash reverses that in a minute, and the brain reads the heat as morning.”",
+      "attribution": "Dr. Ravenna",
+      "source": null,
+      "source_url": null,
+      "background": "plain",
+      "background_media_id": null
+    },
+    {
+      "type": "section",
+      "headline": {
+        "inlines": [],
+        "type": "h2"
+      },
+      "content": [
+        {
+          "inlines": [
+            {
+              "text": "The Simplest Sleep Reset You Can Start Tonight"
+            }
+          ],
+          "type": "h3"
+        }
+      ],
+      "image": null,
+      "keep_narrow": false
+    },
+    {
+      "type": "blockquote",
+      "quote": "“Choose one wake time and defend it. Seven days a week. The evening sorts itself out once the morning is fixed.”",
+      "attribution": "Dr. Ravenna",
+      "source": null,
+      "source_url": null,
+      "background": "plain",
+      "background_media_id": null
+    },
+    {
+      "type": "section",
+      "headline": {
+        "inlines": [],
+        "type": "h2"
+      },
+      "content": [
+        {
+          "inlines": [
+            {
+              "text": "Sleep as a Craft"
+            }
+          ],
+          "type": "h3"
+        }
+      ],
+      "image": null,
+      "keep_narrow": false
+    },
+    {
+      "type": "blockquote",
+      "quote": "“I keep a notebook by the bed and write one line each morning. After a month you can see your own pattern, and it is usually kinder than the one you feared.”",
+      "attribution": "Dr. Ravenna",
+      "source": null,
+      "source_url": null,
+      "background": "plain",
+      "background_media_id": null
+    },
+    {
+      "type": "section",
+      "headline": {
+        "inlines": [
+          {
+            "text": "Share this episode"
+          }
+        ],
+        "type": "h2"
+      },
+      "content": [
+        {
+          "type": "p",
+          "inlines": [
+            {
+              "type": "text",
+              "text": "If this one helped you, pass it to a friend who is up at 3 a.m. too.",
+              "marks": [],
+              "href": null
+            }
+          ]
+        }
+      ],
+      "image": null,
+      "keep_narrow": false
+    },
+    {
+      "type": "faq",
+      "title": "FAQs",
+      "questions": [
+        {
+          "type": "question",
+          "prompt": [
+            {
+              "text": "Who is Dr. Ravenna Fairhallowen?"
+            }
+          ],
+          "answer": [
+            {
+              "type": "p",
+              "inlines": [
+                {
+                  "type": "text",
+                  "text": "Dr. Ravenna Fairhallowen is a synthetic guest, invented for this test fixture. The episode introduces her as a sleep physiologist who works with shift workers, and she spends most of it on the timing of sleep rather than its length.",
+                  "marks": [],
+                  "href": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "question",
+          "prompt": [
+            {
+              "text": "How does the body clock change in perimenopause?"
+            }
+          ],
+          "answer": [
+            {
+              "type": "p",
+              "inlines": [
+                {
+                  "type": "text",
+                  "text": "The body clock sets a daily rhythm for sleepiness, temperature and alertness. Dr. Fairhallowen describes it as a timetable that hormones help keep, so when those hormones change, the timetable slips. Night waking, warmth and afternoon tiredness can then turn up together.",
+                  "marks": [],
+                  "href": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "question",
+          "prompt": [
+            {
+              "text": "Why does melatonin arrive later after forty?"
+            }
+          ],
+          "answer": [
+            {
+              "type": "p",
+              "inlines": [
+                {
+                  "type": "text",
+                  "text": "The brain releases melatonin as the light fades; the name comes from the \"darkening\" of skin cells where it was first found. Dr. Fairhallowen says the evening rise drifts later and grows smaller with age, so bedtime can come before the body is ready for it. Add hot nights and early waking, so the timing of light, meals and rest needs more care than it once did. Her advice is to plan the evening around that later rise.",
+                  "marks": [],
+                  "href": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "question",
+          "prompt": [
+            {
+              "text": "What do alcohol and late screens do to sleep?"
+            }
+          ],
+          "answer": [
+            {
+              "type": "p",
+              "inlines": [
+                {
+                  "type": "text",
+                  "text": "A nightcap helps you drop off and then breaks up the early hours as the body clears it. Dr. Fairhallowen calls bright evening screens \"a sunrise in your hand\", and they push the clock back just when it should be winding down. She suggests a last drink well before bed, low warm lights after dinner and a phone that charges in the kitchen.",
+                  "marks": [],
+                  "href": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "layout": "child",
+  "hero_layout": "simple_text",
+  "hero_media_id": "00000000-0000-4000-8000-0000000c0031",
+  "hero_focal_x": null,
+  "hero_focal_y": null,
+  "hero_text": null,
+  "structured_data": null,
+  "search_phrase": null,
+  "subtitle": null,
+  "children": []
+}

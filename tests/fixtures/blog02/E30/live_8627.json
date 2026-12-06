@@ -1,0 +1,643 @@
+{
+  "_fixture_note": "SYNTHETIC — the shape of GET /api/pages/blog/<slug> on Tailor, built by fixtures_gen/blog02.py from this folder's inputs with the golden test's ACCEPTED_DELTAS applied in reverse; invented ids, invented guest.",
+  "id": "00000000-0000-4000-8000-000000000e30",
+  "slug": "strong-roots-muscle-bone-the-midlife-metabolism",
+  "title": "Strong Roots | Muscle, Bone & the Midlife Metabolism | GenX Hits Menopause E30",
+  "parent_slug": "blog",
+  "sort_order": 0,
+  "is_home": false,
+  "page_mode": "navigation",
+  "module_key": null,
+  "status": "published",
+  "nav_area": "header",
+  "thumbnail_media_id": null,
+  "thumbnail_focal_x": null,
+  "thumbnail_focal_y": null,
+  "meta_description": "Heather talks with Dr. Oriel Velloquin (a synthetic guest) about muscle, bone & metabolism in midlife.",
+  "card_media_id": "00000000-0000-4000-8000-0000000c0030",
+  "card_focal_x": null,
+  "card_focal_y": null,
+  "created_at": "2026-09-14T13:41:02.118044Z",
+  "updated_at": "2026-09-21T23:11:47.902615Z",
+  "html": "",
+  "js": "",
+  "scss": "",
+  "author_display_name": {
+    "first_name": "Heather",
+    "last_name": "Reilly Hiemstra"
+  },
+  "last_edited_by_display_name": {
+    "first_name": "Heather",
+    "last_name": "Reilly Hiemstra"
+  },
+  "published_at": "2026-07-09T16:48:00Z",
+  "tags": [
+    {
+      "slug": "podcast",
+      "name": "Podcast",
+      "color": null
+    }
+  ],
+  "feeds": [],
+  "galleries": [],
+  "content_mode": "blocks",
+  "blocks": [
+    {
+      "type": "section",
+      "headline": {
+        "inlines": [],
+        "type": "h2"
+      },
+      "content": [
+        {
+          "type": "p",
+          "inlines": [
+            {
+              "type": "text",
+              "text": "In ",
+              "marks": [],
+              "href": null
+            },
+            {
+              "type": "text",
+              "text": "“Strong Roots | Muscle, Bone & the Midlife Metabolism”",
+              "marks": [
+                "strong"
+              ],
+              "href": null
+            },
+            {
+              "type": "text",
+              "text": ", host ",
+              "marks": [],
+              "href": null
+            },
+            {
+              "type": "text",
+              "text": "Heather Reilly Hiemstra",
+              "marks": [],
+              "href": "/about"
+            },
+            {
+              "type": "text",
+              "text": " sits down with ",
+              "marks": [],
+              "href": null
+            },
+            {
+              "type": "text",
+              "text": "Dr. Oriel Velloquin",
+              "marks": [
+                "strong"
+              ],
+              "href": null
+            },
+            {
+              "type": "text",
+              "text": " — sports medicine physician and synthetic test guest — for a conversation about muscle, bone and the midlife metabolism.",
+              "marks": [],
+              "href": null
+            }
+          ]
+        },
+        {
+          "type": "cta",
+          "label": "Listen on Spotify",
+          "href": "https://open.spotify.com/episode/0SynthEp30AbCdEfGhJkLm"
+        },
+        {
+          "type": "cta",
+          "label": "Listen on Apple",
+          "href": "https://podcasts.apple.com/us/podcast/strong-roots-muscle-bone-midlife-metabolism/id1785708777?i=1000000000030"
+        },
+        {
+          "type": "cta",
+          "label": "Listen on Audible",
+          "href": "https://www.amazon.com/GenX-Hits-Menopause/dp/B0DQ8YXF3D"
+        }
+      ],
+      "image": null,
+      "keep_narrow": false
+    },
+    {
+      "type": "toc",
+      "title": "On this page"
+    },
+    {
+      "type": "section",
+      "headline": {
+        "inlines": [],
+        "type": "h2"
+      },
+      "content": [
+        {
+          "type": "p",
+          "inlines": [
+            {
+              "type": "text",
+              "text": "Heather Reilly-Hemstra sits down with Oriel D. Velloquin, MD MPH, who coaches a masters rowing crew at dawn, lectures on injuries at Wyndlecombe University, and keeps a set of kettlebells under her desk, about the case for muscle.",
+              "marks": [],
+              "href": null
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "inlines": [
+            {
+              "type": "text",
+              "text": "Muscle burns sugar, steadies the hips and carries the groceries, and from about forty it shrinks a little every year unless someone gives it a reason to stay.",
+              "marks": [],
+              "href": null
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "inlines": [
+            {
+              "type": "text",
+              "text": "Tired legs on the stairs, a wobble on one foot, a blood test that came back borderline: this episode is about the small, regular work that changes all three.",
+              "marks": [],
+              "href": null
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "inlines": [
+            {
+              "type": "text",
+              "text": "Conversations include:",
+              "marks": [],
+              "href": null
+            }
+          ]
+        },
+        {
+          "type": "ul",
+          "items": [
+            {
+              "type": "li",
+              "inlines": [
+                {
+                  "type": "text",
+                  "text": "The Muscle Bank",
+                  "marks": [
+                    "strong"
+                  ],
+                  "href": null
+                },
+                {
+                  "type": "text",
+                  "text": " Why muscle is the body’s largest store for blood sugar — and how a sitting-down decade quietly empties it.",
+                  "marks": [],
+                  "href": null
+                }
+              ]
+            },
+            {
+              "type": "li",
+              "inlines": [
+                {
+                  "type": "text",
+                  "text": "Bone Loading & Menopause Hormones",
+                  "marks": [
+                    "strong"
+                  ],
+                  "href": null
+                },
+                {
+                  "type": "text",
+                  "text": " How falling estrogen changes bone turnover, and why the right kind of impact helps keep bones strong.",
+                  "marks": [],
+                  "href": null
+                }
+              ]
+            },
+            {
+              "type": "li",
+              "inlines": [
+                {
+                  "type": "text",
+                  "text": "Five Habits of Strength",
+                  "marks": [
+                    "strong"
+                  ],
+                  "href": null
+                },
+                {
+                  "type": "text",
+                  "text": " Lifting, walking, protein, sleep — and a fifth habit that gets skipped: rest days, planned like workouts.",
+                  "marks": [],
+                  "href": null
+                }
+              ]
+            },
+            {
+              "type": "li",
+              "inlines": [
+                {
+                  "type": "text",
+                  "text": "The Grip Strength Study",
+                  "marks": [
+                    "strong"
+                  ],
+                  "href": null
+                },
+                {
+                  "type": "text",
+                  "text": " What a simple squeeze test may say about health in later life, and how to train it at home.",
+                  "marks": [],
+                  "href": null
+                }
+              ]
+            },
+            {
+              "type": "li",
+              "inlines": [
+                {
+                  "type": "text",
+                  "text": "First Steps on the Mat",
+                  "marks": [
+                    "strong"
+                  ],
+                  "href": null
+                },
+                {
+                  "type": "text",
+                  "text": " From two sets of sit-to-stands to asking for a bone density scan, how to start without a gym membership.",
+                  "marks": [],
+                  "href": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "inlines": [
+            {
+              "type": "text",
+              "text": "Dr. Oriel works through a week of her own training on air, including the day she skipped.",
+              "marks": [],
+              "href": null
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "inlines": [
+            {
+              "type": "text",
+              "text": "Listen, pick one move from the episode, and do it three times this week.",
+              "marks": [],
+              "href": null
+            }
+          ]
+        }
+      ],
+      "image": null,
+      "keep_narrow": false
+    },
+    {
+      "type": "section",
+      "headline": {
+        "inlines": [
+          {
+            "text": "About Dr. Oriel Velloquin"
+          }
+        ],
+        "type": "h2"
+      },
+      "content": [
+        {
+          "type": "p",
+          "inlines": [
+            {
+              "type": "text",
+              "text": "Dr. Oriel Velloquin is a sports medicine physician who treats rowers, runners and the occasional retired ballet dancer. She is a synthetic guest, invented for testing: no real person stands behind the name.",
+              "marks": [],
+              "href": null
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "inlines": [
+            {
+              "type": "text",
+              "text": "Her rowing club prints a one-page newsletter called “Heavy Things”, which she edits on the train. She also paints seascapes badly and says so.",
+              "marks": [],
+              "href": null
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "inlines": [
+            {
+              "type": "text",
+              "text": "Dr. Oriel lives by the river, rows when the water is flat, and lifts when it is not.",
+              "marks": [],
+              "href": null
+            }
+          ]
+        }
+      ],
+      "image": null,
+      "keep_narrow": false
+    },
+    {
+      "type": "section",
+      "headline": {
+        "inlines": [
+          {
+            "text": "Episode Highlights"
+          }
+        ],
+        "type": "h2"
+      },
+      "content": [
+        {
+          "inlines": [
+            {
+              "text": "Muscle, Blood Sugar, and the Sitting Decade"
+            }
+          ],
+          "type": "h3"
+        }
+      ],
+      "image": null,
+      "keep_narrow": false
+    },
+    {
+      "type": "blockquote",
+      "quote": "“Your muscles are where most of your lunch goes. Use them after a meal, even a ten-minute walk, and your blood sugar notices.”",
+      "attribution": "Dr. Oriel",
+      "source": null,
+      "source_url": null,
+      "background": "plain",
+      "background_media_id": null
+    },
+    {
+      "type": "section",
+      "headline": {
+        "inlines": [],
+        "type": "h2"
+      },
+      "content": [
+        {
+          "inlines": [
+            {
+              "text": "The Fifth Habit: Rest Days and Recovery"
+            }
+          ],
+          "type": "h3"
+        }
+      ],
+      "image": null,
+      "keep_narrow": false
+    },
+    {
+      "type": "blockquote",
+      "quote": "“The rest day is part of the training plan. Muscle gets stronger while you recover, so I put the day off in my calendar in ink.”",
+      "attribution": "Dr. Oriel",
+      "source": null,
+      "source_url": null,
+      "background": "plain",
+      "background_media_id": null
+    },
+    {
+      "type": "section",
+      "headline": {
+        "inlines": [],
+        "type": "h2"
+      },
+      "content": [
+        {
+          "inlines": [
+            {
+              "text": "Bone, Impact, and the Hormone Shift"
+            }
+          ],
+          "type": "h3"
+        }
+      ],
+      "image": null,
+      "keep_narrow": false
+    },
+    {
+      "type": "blockquote",
+      "quote": "“Bone grows where it is asked to work. After menopause it needs a firmer request, and a few small hops on the kitchen floor make one.”",
+      "attribution": "Dr. Oriel",
+      "source": null,
+      "source_url": null,
+      "background": "plain",
+      "background_media_id": null
+    },
+    {
+      "type": "section",
+      "headline": {
+        "inlines": [],
+        "type": "h2"
+      },
+      "content": [
+        {
+          "inlines": [
+            {
+              "text": "Sit-to-Stands, Stairs, and the Limits of Walking"
+            }
+          ],
+          "type": "h3"
+        }
+      ],
+      "image": null,
+      "keep_narrow": false
+    },
+    {
+      "type": "blockquote",
+      "quote": "“My kitchen chair is now my gym. Twice a day, up and down, while the kettle boils.”",
+      "attribution": "Heather",
+      "source": null,
+      "source_url": null,
+      "background": "plain",
+      "background_media_id": null
+    },
+    {
+      "type": "section",
+      "headline": {
+        "inlines": [],
+        "type": "h2"
+      },
+      "content": [
+        {
+          "inlines": [
+            {
+              "text": "The Grip Strength Study"
+            }
+          ],
+          "type": "h3"
+        }
+      ],
+      "image": null,
+      "keep_narrow": false
+    },
+    {
+      "type": "blockquote",
+      "quote": "“Grip is easy to measure and easy to train. Carry the shopping in two hands, hang from a bar for a few seconds, and check again in a month.”",
+      "attribution": "Dr. Oriel",
+      "source": null,
+      "source_url": null,
+      "background": "plain",
+      "background_media_id": null
+    },
+    {
+      "type": "section",
+      "headline": {
+        "inlines": [
+          {
+            "text": "Share this episode"
+          }
+        ],
+        "type": "h2"
+      },
+      "content": [
+        {
+          "type": "p",
+          "inlines": [
+            {
+              "type": "text",
+              "text": "If this one helped you, pass it to a friend who is ready to pick up something heavy.",
+              "marks": [],
+              "href": null
+            }
+          ]
+        }
+      ],
+      "image": null,
+      "keep_narrow": false
+    },
+    {
+      "type": "faq",
+      "title": "FAQs",
+      "questions": [
+        {
+          "type": "question",
+          "prompt": [
+            {
+              "text": "What does falling estrogen do to bones during perimenopause and menopause?"
+            }
+          ],
+          "answer": [
+            {
+              "type": "p",
+              "inlines": [
+                {
+                  "type": "text",
+                  "text": "Estrogen helps balance the cells that build bone and the cells that clear it, so when it falls, bone can be cleared faster than it is rebuilt. Dr. Velloquin suggests regular impact, such as brisk walking with a few small jumps, and strength work twice a week as a first, concrete step.",
+                  "marks": [],
+                  "href": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "question",
+          "prompt": [
+            {
+              "text": "Who is Dr. Oriel Velloquin?"
+            }
+          ],
+          "answer": [
+            {
+              "type": "p",
+              "inlines": [
+                {
+                  "type": "text",
+                  "text": "Dr. Oriel Velloquin is a synthetic guest, invented for this test fixture. The episode introduces her as a sports medicine physician and rowing coach, and she spends most of it on strength training after forty.",
+                  "marks": [],
+                  "href": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "question",
+          "prompt": [
+            {
+              "text": "Why does muscle matter for blood sugar in midlife?"
+            }
+          ],
+          "answer": [
+            {
+              "type": "p",
+              "inlines": [
+                {
+                  "type": "text",
+                  "text": "Muscle takes up much of the sugar in the blood after a meal, so less muscle leaves more sugar circulating. Dr. Velloquin explains that even short bouts of strength work help muscle take up sugar again.",
+                  "marks": [],
+                  "href": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "question",
+          "prompt": [
+            {
+              "text": "What is the grip strength study about?"
+            }
+          ],
+          "answer": [
+            {
+              "type": "p",
+              "inlines": [
+                {
+                  "type": "text",
+                  "text": "The episode describes research in which a simple grip test tracked general health in later life. Dr. Velloquin treats it as a signal worth watching, not a verdict, and suggests carrying heavy shopping bags as easy practice.",
+                  "marks": [],
+                  "href": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "question",
+          "prompt": [
+            {
+              "text": "What is a simple first step toward building strength at home?"
+            }
+          ],
+          "answer": [
+            {
+              "type": "p",
+              "inlines": [
+                {
+                  "type": "text",
+                  "text": "Start with sit-to-stands from a kitchen chair: two sets, as many as feel steady, three days a week. Add a little weight when they feel easy, and ask your clinician whether a bone density scan makes sense for you.",
+                  "marks": [],
+                  "href": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "layout": "child",
+  "hero_layout": "simple_text",
+  "hero_media_id": "00000000-0000-4000-8000-0000000c0030",
+  "hero_focal_x": null,
+  "hero_focal_y": null,
+  "hero_text": null,
+  "structured_data": null,
+  "search_phrase": null,
+  "subtitle": null,
+  "children": []
+}
